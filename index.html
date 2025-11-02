@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+   <html lan='en'>
+     <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link rel="shortcut icon" href="assets/favicon4.ico" type="image/x-icon">
+       <title>Score Input</title>
+       <link rel="stylesheet" href="index.css">
+     </head>
+     <body>
+        <header class="header">
+            <div class="header_nav">
+               <div class="header_nav_div">
+                  <a href="#" class="header_nav_logo">
+                    <img src="assets/favicon4.ico" alt="Logo">
+                    <strong>EdiMars</strong>
+                 </a>
+               </div>
+
+               <div class="header_nav_links">
+                  <a href="#">Sign Up</a>
+                  <a href="#">Sign In</a>
+               </div> 
+            </div>
+        </header>
+        <main id="main-container">
+           <h1 class="score-board">Total Score Board</h1>
+        <form class="form">
+           <div class="form_box">
+                <div class="form_box_input">
+                    <label for="math">Maths:</label>
+                    <input type="number" id="math" name="math">
+                </div>
+                <div class="form_box_input">
+                    <label for="science">Science:</label>
+                    <input type="number" id="science" name="science">
+                </div>
+                <div class="form_box_input">
+                    <label for="english">English:</label>
+                    <input type="number" id="english" name="english">
+                </div>
+
+                <div class="form_box_input">
+                    <p id="total-score"></p>
+                </div>
+
+                <button type="button" id="calculate-btn">Calculate Scores</button>
+           </div>  
+        </form> 
+        </main>
+        <script src="/main.js"></script>
+     </body>
+   </html>

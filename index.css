@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    background-color: linear-gradient(to right, #eee, #fc510e, #08BCED);
+}
+body:hover {
+    background: bisque;
+    transition: all .3s ease-in-out;
+}
+.header {
+    background-color: #203040;
+    top: 0;
+    width: 100%;
+    left: 0;
+    position: fixed;
+    z-index: 99;
+}
+.header_nav {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header_nav_div .header_nav_logo{
+    font-family: serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 3px;
+    text-decoration: none;
+    font-size: 50px;
+    font-weight: 600;
+}
+.header_nav_logo strong {
+    color: transparent;
+}
+.header_nav_logo strong:hover {
+    color: #034652;
+    border-radius: 10px;
+    transition: all .3s ease-in-out;
+}
+.header_nav_logo strong {
+    -webkit-text-stroke: 2px #08BCED;
+}
+.header_nav_links {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    gap: 6px;
+    padding: 5px;
+}
+.header_nav_links a {
+    color: #08BCED;
+    font-size: 20px;
+    font-family: serif;
+    font-weight: 600;
+}
+#main-container {
+    display: block;
+    margin-left: 30%;
+    margin-top: 10%;
+    background-color: #eee;
+    width: 500px;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.score-board {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: -10%;
+    color: #08BCED;
+    text-decoration: underline;
+    margin-top: 10%;
+}
+.form {
+    padding: 20px 15px;
+    margin: 60px;
+}
+.form_box {
+    padding: 10px 20px;
+    margin: 10px auto;
+    margin-top: -18%;
+}
+.form_box_input label {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: serif;
+}
+.form_box_input {
+    padding: 13px 15px;
+}
+input {
+    border-bottom: #034652 2px solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    outline: none;
+    width: 70%;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 3%;
+}
+#total-score {
+    margin-top: 6%;
+    margin-bottom: 4%;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 10%;
+}
+#calculate-btn {
+    margin-left: 30%;
+    margin-top: 3%;
+    padding: 10px 15px;
+    cursor: pointer;
+    background: #034652;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: -18px;
+    border: #203040 1px solid;
+    border-radius: 4px;
+}
+#calculate-btn:hover {
+    background-color: #075866;
+    transition: all .3s ease-in-out;
+}
+
